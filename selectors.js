@@ -1,4 +1,4 @@
-const botSideSelector = ".ce70";
+const botSideSelector = ".ceo0";
 const reloadButtonSelector = ".c0g0";
 const tradeButtonSelector = ".Button-module_root__8RX49";
 const cardSelector = ".c3t7";
