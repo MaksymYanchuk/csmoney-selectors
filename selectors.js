@@ -1,4 +1,4 @@
-const botSideSelector = '#layout-page-content-area astro-island[component-export="PageContent"] > div > div:nth-child(2) > div:first-child';
+const botSideSelector = '#layout-page-content-area astro-island[component-export="PageContent"] > div > div:nth-child(2) > div:nth-child(3)'
 const reloadButtonSelector = ".c0h0";
 const tradeButtonSelector = ".Button-module_root__8RX49";
 const cardSelector = ".c3u7";
